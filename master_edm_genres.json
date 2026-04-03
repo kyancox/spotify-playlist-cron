@@ -1,0 +1,211 @@
+{
+  "generated_at": 1774103870,
+  "method": "union(monthly filtered edm genres, liked_songs_edm_genres)",
+  "genre_count": 50,
+  "genres": [
+    {
+      "genre": "house",
+      "count": 213
+    },
+    {
+      "genre": "tech house",
+      "count": 135
+    },
+    {
+      "genre": "melodic house",
+      "count": 63
+    },
+    {
+      "genre": "melodic techno",
+      "count": 45
+    },
+    {
+      "genre": "stutter house",
+      "count": 31
+    },
+    {
+      "genre": "techno",
+      "count": 30
+    },
+    {
+      "genre": "disco house",
+      "count": 24
+    },
+    {
+      "genre": "uk garage",
+      "count": 22
+    },
+    {
+      "genre": "progressive house",
+      "count": 21
+    },
+    {
+      "genre": "nu disco",
+      "count": 19
+    },
+    {
+      "genre": "afro house",
+      "count": 18
+    },
+    {
+      "genre": "drum and bass",
+      "count": 16
+    },
+    {
+      "genre": "electronic",
+      "count": 16
+    },
+    {
+      "genre": "hard house",
+      "count": 15
+    },
+    {
+      "genre": "lo-fi house",
+      "count": 15
+    },
+    {
+      "genre": "funky house",
+      "count": 14
+    },
+    {
+      "genre": "french house",
+      "count": 14
+    },
+    {
+      "genre": "chicago house",
+      "count": 13
+    },
+    {
+      "genre": "trance",
+      "count": 12
+    },
+    {
+      "genre": "electro",
+      "count": 12
+    },
+    {
+      "genre": "bass house",
+      "count": 10
+    },
+    {
+      "genre": "minimal techno",
+      "count": 10
+    },
+    {
+      "genre": "indie dance",
+      "count": 9
+    },
+    {
+      "genre": "tribal house",
+      "count": 9
+    },
+    {
+      "genre": "edm",
+      "count": 9
+    },
+    {
+      "genre": "deep house",
+      "count": 8
+    },
+    {
+      "genre": "progressive trance",
+      "count": 8
+    },
+    {
+      "genre": "rally house",
+      "count": 8
+    },
+    {
+      "genre": "acid house",
+      "count": 8
+    },
+    {
+      "genre": "electroclash",
+      "count": 8
+    },
+    {
+      "genre": "dubstep",
+      "count": 7
+    },
+    {
+      "genre": "organic house",
+      "count": 4
+    },
+    {
+      "genre": "dub techno",
+      "count": 3
+    },
+    {
+      "genre": "garage rock",
+      "count": 3
+    },
+    {
+      "genre": "alternative dance",
+      "count": 2
+    },
+    {
+      "genre": "italo disco",
+      "count": 2
+    },
+    {
+      "genre": "progressive rock",
+      "count": 2
+    },
+    {
+      "genre": "witch house",
+      "count": 2
+    },
+    {
+      "genre": "hip house",
+      "count": 2
+    },
+    {
+      "genre": "g-house",
+      "count": 2
+    },
+    {
+      "genre": "jazz house",
+      "count": 1
+    },
+    {
+      "genre": "latin house",
+      "count": 1
+    },
+    {
+      "genre": "dancehall",
+      "count": 1
+    },
+    {
+      "genre": "hard techno",
+      "count": 1
+    },
+    {
+      "genre": "edm trap",
+      "count": 1
+    },
+    {
+      "genre": "future bass",
+      "count": 1
+    },
+    {
+      "genre": "eurodance",
+      "count": 1
+    },
+    {
+      "genre": "dance pop",
+      "count": 1
+    },
+    {
+      "genre": "indie electronic",
+      "count": 1
+    },
+    {
+      "genre": "disco",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "monthly_playlist_genres": "/Users/kyancox/Developer/spotify-playlist-lab/monthly_playlist_genres.json",
+    "liked_songs_edm_genres": "/Users/kyancox/Developer/spotify-playlist-lab/liked_songs_edm_genres.json"
+  }
+}

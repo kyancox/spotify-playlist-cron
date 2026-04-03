@@ -1,0 +1,28 @@
+# Secrets / auth
+.env
+.cache
+.spotify_tokens.json
+web/.env.local
+
+# Python
+.venv
+__pycache__/
+*.pyc
+
+# Generated state (personal data)
+state/seen_*.json
+state/master_tracks.json
+
+# Run logs (personal data)
+logs/weekly_run_*.json
+
+# Removal log (personal data)
+removed_tracks.jsonl
+
+# Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/.vercel/
+*.tsbuildinfo
